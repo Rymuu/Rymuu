@@ -2,7 +2,7 @@
   <img src="./portfolio.png" alt="Mon portfolio : une console à deux écrans, entourée de six cartouches de projets" width="100%">
 </a>
 
-<h2 align="center"><a href="https://rymuu.github.io">▶ Ouvrir mon portfolio</a></h2>
+<h2 align="center"><a href="https://rymuu.github.io">Ouvrir mon portfolio →</a></h2>
 
 <p align="center">
   Dév web fullstack, en alternance chez <b>Codoc</b> et en 2e année de cycle ingénieur à l’<b>EPITA</b>.<br>
